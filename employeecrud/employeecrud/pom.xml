@@ -9,10 +9,10 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.exam</groupId>
-	<artifactId>studentcrud</artifactId>
+	<artifactId>employeecrud</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>studentcrud</name>
-	<description>Demo project for Spring Boot</description>
+	<name>employeecrud</name>
+	<description>Employee Management CRUD System</description>
 	<url/>
 	<licenses>
 		<license/>

@@ -1,9 +1,9 @@
-const apiUrl = "http://localhost:8081/students";
+const apiUrl = "http://localhost:8081/employees";
 
 function addItem() {
     const data = {
         name: document.getElementById("field1").value,
-        course: document.getElementById("field2").value
+        department: document.getElementById("field2").value
     };
 
     fetch(apiUrl, {
@@ -29,7 +29,7 @@ function loadItems() {
                 <tr>
                     <td>${item.id}</td>
                     <td>${item.name}</td>
-                    <td>${item.course}</td>
+                    <td>${item.department}</td>
                     <td>
                         <button class="action-btn update" onclick="updateItem(${item.id})">Update</button>
                         <button class="action-btn delete" onclick="deleteItem(${item.id})">Delete</button>
@@ -44,7 +44,7 @@ function loadItems() {
 function updateItem(id) {
     const data = {
         name: document.getElementById("field1").value,
-        course: document.getElementById("field2").value
+        department: document.getElementById("field2").value
     };
 
     fetch(`${apiUrl}/${id}`, {

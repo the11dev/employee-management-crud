@@ -1,4 +1,4 @@
-package com.exam.studentcrud.entity;
+package com.exam.employeecrud.entity;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
@@ -6,26 +6,23 @@ import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 
 @Entity
-public class Student {
+public class Employee {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
     private String name;
-    private String course;
+    private String department;
 
-    // Default constructor (required by JPA)
-    public Student() {
+    public Employee() {
     }
 
-    // Parameterized constructor
-    public Student(String name, String course) {
+    public Employee(String name, String department) {
         this.name = name;
-        this.course = course;
+        this.department = department;
     }
 
-    // Getters and Setters
     public Long getId() {
         return id;
     }
@@ -42,11 +39,11 @@ public class Student {
         this.name = name;
     }
 
-    public String getCourse() {
-        return course;
+    public String getDepartment() {
+        return department;
     }
 
-    public void setCourse(String course) {
-        this.course = course;
+    public void setDepartment(String department) {
+        this.department = department;
     }
 }
