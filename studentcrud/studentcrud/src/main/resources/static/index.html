@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Employee Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2 id="appTitle">Employee Management System</h2>
+
+    <div class="form-box">
+        <label id="label1">Employee Name</label>
+        <input type="text" id="field1" placeholder="Enter employee name">
+
+        <label id="label2">Department</label>
+        <input type="text" id="field2" placeholder="Enter department">
+
+        <button onclick="addItem()">Add Employee</button>
+        <button onclick="loadItems()">View Employees</button>
+    </div>
+
+    <h3>Employee Records</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th id="th1">Employee Name</th>
+                <th id="th2">Department</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="itemTable"></tbody>
+    </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
