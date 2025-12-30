@@ -1,11 +1,9 @@
-const apiUrl = "http://localhost:8081/employees";
-
+const apiUrl = "/employees";
 function addItem() {
     const data = {
         name: document.getElementById("field1").value,
         department: document.getElementById("field2").value
     };
-
     fetch(apiUrl, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -16,14 +14,12 @@ function addItem() {
         loadItems();
     });
 }
-
 function loadItems() {
     fetch(apiUrl)
     .then(res => res.json())
     .then(data => {
         const table = document.getElementById("itemTable");
         table.innerHTML = "";
-
         data.forEach(item => {
             const row = `
                 <tr>
